@@ -1,0 +1,11 @@
+{
+  "name": "template-notion-site",
+  "version": "1.0.0",
+  "description": "Landing page para venda de template Notion para estudantes",
+  "scripts": {
+    "start": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
